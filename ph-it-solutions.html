@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PH IT Solutions — Tecnologia que sustenta o seu negócio</title>
+<meta name="description" content="PH IT Solutions: suporte de TI, infraestrutura, nuvem e segurança para empresas. Atendimento em Brasília e todo o Brasil.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0B1220;
+    --ink-soft:#46536B;
+    --ice:#F5F8FC;
+    --paper:#FFFFFF;
+    --cobalt:#2450FF;
+    --cobalt-deep:#1435B8;
+    --signal:#22D3EE;
+    --line:#DCE4F0;
+    --radius:14px;
+    --display:'Space Grotesk',sans-serif;
+    --body:'Inter',sans-serif;
+    --mono:'IBM Plex Mono',monospace;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;font-size:16px}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%}
+  :focus-visible{outline:3px solid var(--cobalt);outline-offset:2px;border-radius:4px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .mono{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+
+  /* ===== Header ===== */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:1.15rem}
+  .logo-mark{width:34px;height:34px;border-radius:8px;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:var(--mono);font-size:.7rem;font-weight:500}
+  .logo-mark span{color:var(--signal)}
+  .nav-links{display:flex;gap:28px;align-items:center}
+  .nav-links a{font-size:.92rem;font-weight:500;color:var(--ink-soft);transition:color .2s}
+  .nav-links a:hover{color:var(--ink)}
+  .btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;font-size:.92rem;transition:transform .15s,box-shadow .15s;cursor:pointer;border:none}
+  .btn-primary{background:var(--cobalt);color:#fff;box-shadow:0 4px 14px rgba(36,80,255,.28)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(36,80,255,.35)}
+  .btn-ghost{border:1.5px solid var(--line);color:var(--ink);background:transparent}
+  .btn-ghost:hover{border-color:var(--cobalt);color:var(--cobalt)}
+  .menu-toggle{display:none;background:none;border:none;font-size:1.6rem;cursor:pointer;color:var(--ink)}
+
+  /* ===== Hero ===== */
+  .hero{background:linear-gradient(180deg,var(--ice) 0%,#fff 100%);border-bottom:1px solid var(--line);overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:88px 0 96px}
+  .eyebrow{color:var(--cobalt);margin-bottom:18px;display:flex;align-items:center;gap:8px}
+  .eyebrow::before{content:"";width:22px;height:2px;background:var(--cobalt);display:inline-block}
+  h1{font-family:var(--display);font-size:clamp(2.2rem,4.6vw,3.4rem);line-height:1.12;font-weight:700;letter-spacing:-.02em}
+  h1 em{font-style:normal;color:var(--cobalt)}
+  .hero p.lead{margin:22px 0 32px;font-size:1.12rem;color:var(--ink-soft);max-width:32rem}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+
+  /* terminal — elemento assinatura */
+  .terminal{background:var(--ink);border-radius:var(--radius);box-shadow:0 24px 60px rgba(11,18,32,.28);overflow:hidden;font-family:var(--mono);font-size:.82rem}
+  .term-bar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#111a2e;border-bottom:1px solid #1d2a45}
+  .term-bar i{width:11px;height:11px;border-radius:50%;display:inline-block}
+  .term-bar i:nth-child(1){background:#FF5F57}.term-bar i:nth-child(2){background:#FEBC2E}.term-bar i:nth-child(3){background:#28C840}
+  .term-bar span{margin-left:8px;color:#5b6b8c;font-size:.72rem}
+  .term-body{padding:20px 22px;color:#AEBBD6;min-height:250px}
+  .term-body .ln{display:flex;gap:10px;margin-bottom:10px;opacity:0;animation:rise .4s forwards}
+  .term-body .ln:nth-child(1){animation-delay:.2s}
+  .term-body .ln:nth-child(2){animation-delay:.7s}
+  .term-body .ln:nth-child(3){animation-delay:1.2s}
+  .term-body .ln:nth-child(4){animation-delay:1.7s}
+  .term-body .ln:nth-child(5){animation-delay:2.2s}
+  .term-body .ln:nth-child(6){animation-delay:2.7s}
+  .ok{color:#34D399}.acc{color:var(--signal)}.dim{color:#5b6b8c}
+  .cursor{display:inline-block;width:8px;height:15px;background:var(--signal);animation:blink 1s steps(1) infinite;vertical-align:middle}
+  @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  @keyframes blink{50%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){
+    .term-body .ln{animation:none;opacity:1}
+    .cursor{animation:none}
+    html{scroll-behavior:auto}
+    .btn-primary:hover{transform:none}
+  }
+
+  /* ===== Seções ===== */
+  section{padding:88px 0}
+  .sec-head{max-width:38rem;margin-bottom:52px}
+  .sec-head .eyebrow{margin-bottom:14px}
+  h2{font-family:var(--display);font-size:clamp(1.7rem,3vw,2.3rem);font-weight:700;letter-spacing:-.01em;line-height:1.2}
+  .sec-head p{margin-top:14px;color:var(--ink-soft)}
+
+  /* Serviços */
+  .services{background:#fff}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .svc{border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:border-color .2s,box-shadow .2s;background:#fff;position:relative}
+  .svc:hover{border-color:var(--cobalt);box-shadow:0 12px 32px rgba(36,80,255,.10)}
+  .svc .tag{font-family:var(--mono);font-size:.68rem;color:var(--cobalt);letter-spacing:.1em;text-transform:uppercase;display:inline-block;margin-bottom:16px;background:rgba(36,80,255,.08);padding:4px 10px;border-radius:999px}
+  .svc h3{font-family:var(--display);font-size:1.15rem;margin-bottom:10px}
+  .svc p{font-size:.94rem;color:var(--ink-soft)}
+
+  /* Como trabalhamos */
+  .process{background:var(--ice);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .step .num{font-family:var(--mono);color:var(--cobalt);font-size:.8rem;margin-bottom:14px}
+  .step h3{font-family:var(--display);font-size:1.05rem;margin-bottom:8px}
+  .step p{font-size:.9rem;color:var(--ink-soft)}
+
+  /* Sobre / diferenciais */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .about-grid ul{list-style:none;display:grid;gap:16px;margin-top:8px}
+  .about-grid li{display:flex;gap:14px;align-items:flex-start;font-size:.97rem;color:var(--ink-soft)}
+  .about-grid li strong{color:var(--ink)}
+  .check{flex:none;width:22px;height:22px;border-radius:50%;background:rgba(36,80,255,.1);color:var(--cobalt);display:grid;place-items:center;font-size:.75rem;margin-top:2px}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .stat{border:1px solid var(--line);border-radius:var(--radius);padding:24px;background:var(--ice)}
+  .stat b{font-family:var(--display);font-size:1.9rem;color:var(--cobalt);display:block;line-height:1.1}
+  .stat span{font-size:.85rem;color:var(--ink-soft)}
+
+  /* CTA / Contato */
+  .cta{background:var(--ink);color:#fff;border-radius:20px;padding:64px 56px;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+  .cta h2{color:#fff}
+  .cta p{color:#AEBBD6;margin-top:14px}
+  .cta .contact-list{list-style:none;display:grid;gap:14px;font-size:.97rem}
+  .cta .contact-list a{color:var(--signal);font-family:var(--mono);font-size:.9rem}
+  .cta .contact-list a:hover{text-decoration:underline}
+  .cta .btn-primary{margin-top:26px}
+
+  footer{padding:36px 0;border-top:1px solid var(--line);margin-top:88px}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:var(--ink-soft);font-size:.85rem}
+
+  /* ===== Responsivo ===== */
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;padding:56px 0 64px}
+    .svc-grid{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .about-grid,.cta{grid-template-columns:1fr}
+    .cta{padding:44px 30px}
+    section{padding:64px 0}
+  }
+  @media (max-width:640px){
+    .nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;padding:20px 24px;border-bottom:1px solid var(--line);gap:18px;align-items:flex-start}
+    .nav-links.open{display:flex}
+    .menu-toggle{display:block}
+    .svc-grid,.steps,.stats{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="PH IT Solutions — início">
+      <span class="logo-mark">PH<span>_</span></span>
+      PH&nbsp;IT&nbsp;Solutions
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" onclick="toggleMenu(this)">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#como-trabalhamos">Como trabalhamos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato" class="btn btn-primary" style="padding:10px 18px">Fale conosco</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow mono">Tecnologia da informação para empresas</p>
+        <h1>Sua TI funcionando. <em>Sempre.</em></h1>
+        <p class="lead">A PH IT Solutions cuida da infraestrutura, do suporte e da segurança da sua empresa para que você foque no que importa: o seu negócio.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contato">Solicitar orçamento</a>
+          <a class="btn btn-ghost" href="#servicos">Conhecer serviços</a>
+        </div>
+      </div>
+      <div class="terminal" aria-hidden="true">
+        <div class="term-bar"><i></i><i></i><i></i><span>ph-monitor — status</span></div>
+        <div class="term-body">
+          <div class="ln"><span class="acc">$</span> ph status --all</div>
+          <div class="ln"><span class="ok">✓</span> servidores <span class="dim">............</span> <span class="ok">online</span></div>
+          <div class="ln"><span class="ok">✓</span> backups <span class="dim">..............</span> <span class="ok">atualizados</span></div>
+          <div class="ln"><span class="ok">✓</span> segurança <span class="dim">............</span> <span class="ok">protegido</span></div>
+          <div class="ln"><span class="ok">✓</span> rede <span class="dim">.................</span> <span class="ok">estável</span></div>
+          <div class="ln"><span class="acc">$</span> monitoramento 24/7 ativo <span class="cursor"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVIÇOS -->
+  <section class="services" id="servicos">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow mono">Serviços</p>
+        <h2>Tudo o que a TI da sua empresa precisa, em um só parceiro</h2>
+        <p>Do suporte diário ao projeto de infraestrutura completo — soluções sob medida para o tamanho e o momento do seu negócio.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc">
+          <span class="tag">Suporte</span>
+          <h3>Suporte técnico e helpdesk</h3>
+          <p>Atendimento ágil, remoto e presencial, para resolver problemas do dia a dia e manter sua equipe produtiva.</p>
+        </div>
+        <div class="svc">
+          <span class="tag">Infraestrutura</span>
+          <h3>Redes e servidores</h3>
+          <p>Projeto, instalação e manutenção de redes, servidores e estações de trabalho com desempenho e estabilidade.</p>
+        </div>
+        <div class="svc">
+          <span class="tag">Segurança</span>
+          <h3>Segurança da informação</h3>
+          <p>Proteção contra ameaças digitais: firewall, antivírus corporativo, políticas de acesso e conscientização.</p>
+        </div>
+        <div class="svc">
+          <span class="tag">Nuvem</span>
+          <h3>Soluções em nuvem</h3>
+          <p>Migração e gestão de e-mail corporativo, arquivos e sistemas na nuvem, com mobilidade e economia.</p>
+        </div>
+        <div class="svc">
+          <span class="tag">Continuidade</span>
+          <h3>Backup e recuperação</h3>
+          <p>Rotinas automatizadas de backup e planos de recuperação para que nenhum imprevisto pare sua operação.</p>
+        </div>
+        <div class="svc">
+          <span class="tag">Consultoria</span>
+          <h3>Consultoria em TI</h3>
+          <p>Diagnóstico do ambiente atual e planejamento de tecnologia alinhado aos objetivos da sua empresa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO TRABALHAMOS -->
+  <section class="process" id="como-trabalhamos">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow mono">Como trabalhamos</p>
+        <h2>Um método claro, do diagnóstico ao acompanhamento</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <p class="num">01 / diagnóstico</p>
+          <h3>Entendemos seu cenário</h3>
+          <p>Avaliamos a estrutura atual, os riscos e as necessidades reais da sua operação.</p>
+        </div>
+        <div class="step">
+          <p class="num">02 / proposta</p>
+          <h3>Desenhamos a solução</h3>
+          <p>Apresentamos um plano objetivo, com escopo, prazos e investimento transparentes.</p>
+        </div>
+        <div class="step">
+          <p class="num">03 / implantação</p>
+          <h3>Colocamos em prática</h3>
+          <p>Executamos com o mínimo de impacto no seu dia a dia e validamos cada entrega.</p>
+        </div>
+        <div class="step">
+          <p class="num">04 / acompanhamento</p>
+          <h3>Monitoramos sempre</h3>
+          <p>Suporte contínuo, monitoramento proativo e melhorias constantes no ambiente.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="wrap about-grid">
+      <div>
+        <p class="eyebrow mono">Sobre a PH IT Solutions</p>
+        <h2>Tecnologia com atendimento próximo e linguagem simples</h2>
+        <ul>
+          <li><span class="check">✓</span><span><strong>Atendimento humano:</strong> você fala com quem resolve, sem burocracia e sem "tecniquês".</span></li>
+          <li><span class="check">✓</span><span><strong>Proatividade:</strong> monitoramos seu ambiente para prevenir problemas antes que eles aconteçam.</span></li>
+          <li><span class="check">✓</span><span><strong>Sob medida:</strong> soluções ajustadas ao porte e ao orçamento de cada cliente.</span></li>
+          <li><span class="check">✓</span><span><strong>Compromisso:</strong> transparência em prazos, custos e resultados, do início ao fim.</span></li>
+        </ul>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>24/7</b><span>monitoramento contínuo do seu ambiente</span></div>
+        <div class="stat"><b>+99%</b><span>de disponibilidade como meta dos ambientes gerenciados</span></div>
+        <div class="stat"><b>SLA</b><span>prazos de atendimento definidos em contrato</span></div>
+        <div class="stat"><b>DF+BR</b><span>atendimento presencial em Brasília e remoto em todo o país</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <p class="eyebrow mono" style="color:var(--signal)">Contato</p>
+          <h2>Vamos cuidar da TI da sua empresa?</h2>
+          <p>Conte para a gente o seu cenário e receba um diagnóstico inicial sem compromisso.</p>
+          <a class="btn btn-primary" href="mailto:contato@phitsolutions.com.br?subject=Or%C3%A7amento%20-%20PH%20IT%20Solutions">Solicitar orçamento por e-mail</a>
+        </div>
+        <ul class="contact-list">
+          <li>E-mail<br><a href="mailto:contato@phitsolutions.com.br">contato@phitsolutions.com.br</a></li>
+          <li>WhatsApp / Telefone<br><a href="tel:+5561999999999">(61) 99999-9999</a></li>
+          <li>Localização<br><span class="mono" style="color:#AEBBD6">Brasília — DF · atendimento remoto em todo o Brasil</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 PH IT Solutions. Todos os direitos reservados.</span>
+    <span class="mono">ph_it_solutions — uptime é prioridade</span>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu(btn){
+    var nav = document.getElementById('navLinks');
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  }
+  // fecha o menu ao clicar em um link (mobile)
+  document.querySelectorAll('#navLinks a').forEach(function(a){
+    a.addEventListener('click', function(){
+      document.getElementById('navLinks').classList.remove('open');
+      document.querySelector('.menu-toggle').setAttribute('aria-expanded','false');
+    });
+  });
+</script>
+
+</body>
+</html>
