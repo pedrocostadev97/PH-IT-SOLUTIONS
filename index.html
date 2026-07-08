@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PH IT Solutions — Tecnologia que sustenta o seu negócio</title>
+<meta name="description" content="PH IT Solutions: suporte de TI, infraestrutura, nuvem e segurança para empresas. Atendimento em Brasília e todo o Brasil.">
+<link rel="icon" type="image/svg+xml" href="img/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="PH IT Solutions — início">
+      <img src="img/logo.svg" alt="" width="34" height="34" class="logo-img">
+      PH&nbsp;IT&nbsp;Solutions
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" onclick="toggleMenu(this)">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#como-trabalhamos">Como trabalhamos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato" class="btn btn-primary nav-cta">Fale conosco</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow mono">Tecnologia da informação para empresas</p>
+        <h1>Sua TI funcionando. <em>Sempre.</em></h1>
+        <p class="lead">A PH IT Solutions cuida da infraestrutura, do suporte e da segurança da sua empresa para que você foque no que importa: o seu negócio.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contato">Solicitar orçamento</a>
+          <a class="btn btn-ghost" href="#servicos">Conhecer serviços</a>
+        </div>
+      </div>
+      <div class="terminal" aria-hidden="true">
+        <div class="term-bar"><i></i><i></i><i></i><span>ph-monitor — status</span></div>
+        <div class="term-body">
+          <div class="ln"><span class="acc">$</span> ph status --all</div>
+          <div class="ln"><span class="ok">✓</span> servidores <span class="dim">............</span> <span class="ok">online</span></div>
+          <div class="ln"><span class="ok">✓</span> backups <span class="dim">..............</span> <span class="ok">atualizados</span></div>
+          <div class="ln"><span class="ok">✓</span> segurança <span class="dim">............</span> <span class="ok">protegido</span></div>
+          <div class="ln"><span class="ok">✓</span> rede <span class="dim">.................</span> <span class="ok">estável</span></div>
+          <div class="ln"><span class="acc">$</span> monitoramento 24/7 ativo <span class="cursor"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVIÇOS -->
+  <section class="services" id="servicos">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow mono">Serviços</p>
+        <h2>Tudo o que a TI da sua empresa precisa, em um só parceiro</h2>
+        <p>Do suporte diário ao projeto de infraestrutura completo — soluções sob medida para o tamanho e o momento do seu negócio.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc">
+          <span class="tag">Suporte</span>
+          <h3>Suporte técnico e helpdesk</h3>
+          <p>Atendimento ágil, remoto e presencial, para resolver problemas do dia a dia e manter sua equipe produtiva.</p>
+        </div>
+        <div class="svc">
+          <span class="tag">Infraestrutura</span>
+          <h3>Redes e servidores</h3>
+          <p>Projeto, instalação e manutenção de redes, servidores e estações de trabalho com desempenho e estabilidade.</p>
+        </div>
+        <div class="svc">
+          <span class="tag">Segurança</span>
+          <h3>Segurança da informação</h3>
+          <p>Proteção contra ameaças digitais: firewall, antivírus corporativo, políticas de acesso e conscientização.</p>
+        </div>
+        <div class="svc">
+          <span class="tag">Nuvem</span>
+          <h3>Soluções em nuvem</h3>
+          <p>Migração e gestão de e-mail corporativo, arquivos e sistemas na nuvem, com mobilidade e economia.</p>
+        </div>
+        <div class="svc">
+          <span class="tag">Continuidade</span>
+          <h3>Backup e recuperação</h3>
+          <p>Rotinas automatizadas de backup e planos de recuperação para que nenhum imprevisto pare sua operação.</p>
+        </div>
+        <div class="svc">
+          <span class="tag">Consultoria</span>
+          <h3>Consultoria em TI</h3>
+          <p>Diagnóstico do ambiente atual e planejamento de tecnologia alinhado aos objetivos da sua empresa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO TRABALHAMOS -->
+  <section class="process" id="como-trabalhamos">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow mono">Como trabalhamos</p>
+        <h2>Um método claro, do diagnóstico ao acompanhamento</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <p class="num">01 / diagnóstico</p>
+          <h3>Entendemos seu cenário</h3>
+          <p>Avaliamos a estrutura atual, os riscos e as necessidades reais da sua operação.</p>
+        </div>
+        <div class="step">
+          <p class="num">02 / proposta</p>
+          <h3>Desenhamos a solução</h3>
+          <p>Apresentamos um plano objetivo, com escopo, prazos e investimento transparentes.</p>
+        </div>
+        <div class="step">
+          <p class="num">03 / implantação</p>
+          <h3>Colocamos em prática</h3>
+          <p>Executamos com o mínimo de impacto no seu dia a dia e validamos cada entrega.</p>
+        </div>
+        <div class="step">
+          <p class="num">04 / acompanhamento</p>
+          <h3>Monitoramos sempre</h3>
+          <p>Suporte contínuo, monitoramento proativo e melhorias constantes no ambiente.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="wrap about-grid">
+      <div>
+        <p class="eyebrow mono">Sobre a PH IT Solutions</p>
+        <h2>Tecnologia com atendimento próximo e linguagem simples</h2>
+        <ul>
+          <li><span class="check">✓</span><span><strong>Atendimento humano:</strong> você fala com quem resolve, sem burocracia e sem "tecniquês".</span></li>
+          <li><span class="check">✓</span><span><strong>Proatividade:</strong> monitoramos seu ambiente para prevenir problemas antes que eles aconteçam.</span></li>
+          <li><span class="check">✓</span><span><strong>Sob medida:</strong> soluções ajustadas ao porte e ao orçamento de cada cliente.</span></li>
+          <li><span class="check">✓</span><span><strong>Compromisso:</strong> transparência em prazos, custos e resultados, do início ao fim.</span></li>
+        </ul>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>24/7</b><span>monitoramento contínuo do seu ambiente</span></div>
+        <div class="stat"><b>+99%</b><span>de disponibilidade como meta dos ambientes gerenciados</span></div>
+        <div class="stat"><b>SLA</b><span>prazos de atendimento definidos em contrato</span></div>
+        <div class="stat"><b>DF+BR</b><span>atendimento presencial em Brasília e remoto em todo o país</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <p class="eyebrow mono eyebrow-light">Contato</p>
+          <h2>Vamos cuidar da TI da sua empresa?</h2>
+          <p>Conte para a gente o seu cenário e receba um diagnóstico inicial sem compromisso.</p>
+          <a class="btn btn-primary" href="mailto:contato@phitsolutions.com.br?subject=Or%C3%A7amento%20-%20PH%20IT%20Solutions">Solicitar orçamento por e-mail</a>
+        </div>
+        <ul class="contact-list">
+          <li>E-mail<br><a href="mailto:contato@phitsolutions.com.br">contato@phitsolutions.com.br</a></li>
+          <li>WhatsApp / Telefone<br><a href="tel:+5561999999999">(61) 99999-9999</a></li>
+          <li>Localização<br><span class="mono loc">Brasília — DF · atendimento remoto em todo o Brasil</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 PH IT Solutions. Todos os direitos reservados.</span>
+    <span class="mono">ph_it_solutions — uptime é prioridade</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
